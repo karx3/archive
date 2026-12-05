@@ -842,6 +842,23 @@ Description: your Discord status as your iPod listening activity
 Name: iPresence (Helper)
 Author: kainograze <kainograze@gmail.com>
 
+Package: com.karx3.lunaris.player
+Architecture: iphoneos-arm
+Version: 0.4.0~alpha3.12+flat2+repo1-1+debug
+Section: Multimedia
+Maintainer: karx3
+Installed-Size: 5924
+Filename: debs/com.karx3.lunaris.player_0.4.0~alpha3.12+flat2+repo1-1+debug_iphoneos-arm.deb
+Size: 3092488
+MD5sum: 3c57881739e38b26309685b6aff76e17
+SHA1: a883b9951e7a61dc4d97cb343af1f74aea5018a2
+SHA256: 58ab213761aa37fd940fefb131801286a66125f4d08a36c10a7e8771070860b8
+SHA512: 9b8f12a47a35d188f99aaa2e45d4ca359c29623a7c30841d643acf77bd3c465245d382ecdf4bb24d86bf765ac17d56916125f8c308c2994d82ab6336987ea2eb
+Description: Netflix, but from Temu.
+Name: Lunarflix
+Author: karx3
+Icon: https://karx3.github.io/repo/icons/lunarflix.png
+
 Package: com.kjcracks.clutch
 Architecture: iphoneos-arm
 Version: 2.0.4
