@@ -944,6 +944,23 @@ Name: Lunarflix
 Author: karx3
 Icon: https://karx3.github.io/repo/icons/lunarflix.png
 
+Package: com.karx3.lunaris.player
+Architecture: iphoneos-arm
+Version: 0.4.9
+Section: Multimedia
+Maintainer: karx3
+Installed-Size: 11968
+Filename: debs/com.karx3.lunaris.player_0.4.9_iphoneos-arm.deb
+Size: 6642838
+MD5sum: d43f4669bf9c22c43b432e76efb299a7
+SHA1: f4ac07e225b052346fcadc229814da84063dc178
+SHA256: 6758cf9c861b069be833567e54f63ca7a690e1785e95ef47874c92fb4d76dd4c
+SHA512: 4e79b8a3885e81d16afdc488880a375c26a2bea414539b032a839f402826d0fed61b6252b5f2c146b4933bbb5e2f10da25d1ad96ce1dac66f2016fbc28a854b5
+Description: Netflix, but from Temu.
+Name: Lunarflix
+Author: karx3
+Icon: https://karx3.github.io/repo/icons/lunarflix.png
+
 Package: com.kjcracks.clutch
 Architecture: iphoneos-arm
 Version: 2.0.4
