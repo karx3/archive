@@ -1068,13 +1068,13 @@ Architecture: iphoneos-arm
 Version: 1.1.0
 Section: Multimedia
 Maintainer: karx3
-Installed-Size: 12100
+Installed-Size: 12102
 Filename: debs/com.karx3.lunaris.player_1.1.0_iphoneos-arm.deb
-Size: 6715130
-MD5sum: dfdca722348f35628f645897676289a6
-SHA1: 7e8130e6c502ceb5e960bc6d60d2dde0e3b7b0d9
-SHA256: bb6b581d1b76d438e9d76a58b7ee88e0a125792f561895a33bba0776299258d7
-SHA512: 41069b7a2d7c4a2bab03fe394a760e5e1377b584adfaf865c54d05c68bb3fff7ec57732a6e40759a3901c320e427d25c0b13c42f74631880212c3daf829fe274
+Size: 6722778
+MD5sum: 75b7a935837180165dd5384a4d9b80c2
+SHA1: 1db39bfc1889f0a8ec8d157480b8be337c93d1f7
+SHA256: 82d28a8374de8d36c682fd4539f286a68c6d5298c85053ced4b3df1319c5fea3
+SHA512: b64455d94468360d9e607aed18b0910ee02e982c7eaada4dfd2e736ed66ba2d854869ff118dcdc3067e62c977bc313c41044be5585f36fdb9dbbb66c940c49e1
 Description: Netflix, but from Temu.
 Name: Lunarflix
 Author: karx3
