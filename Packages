@@ -844,23 +844,6 @@ Author: kainograze <kainograze@gmail.com>
 
 Package: com.karx3.lunaris.player
 Architecture: iphoneos-arm
-Version: 0.4.0~alpha3.12+flat2+repo1+details1+scroll1-1+debug
-Section: Multimedia
-Maintainer: karx3
-Installed-Size: 5940
-Filename: debs/com.karx3.lunaris.player_0.4.0~alpha3.12+flat2+repo1+details1+scroll1-1+debug_iphoneos-arm.deb
-Size: 3098068
-MD5sum: 8cbf17334ef17b2e15789d3360d5f211
-SHA1: 37ccb6746ed521e1243dd41c6287c72205be9d4e
-SHA256: 607591484a5cb24002582e8eec8355a744d89dd282cff68b9536cc41d5cf432d
-SHA512: ce693dcab977d00cd5c56884b425bd0389b9034efd89b59dd8ff40db566a59f1c90a1d29154abc587d3ab7daee4cbdd0cf17b19ccc5b9c981492296970770248
-Description: Netflix, but from Temu.
-Name: Lunarflix
-Author: karx3
-Icon: https://karx3.github.io/repo/icons/lunarflix.png
-
-Package: com.karx3.lunaris.player
-Architecture: iphoneos-arm
 Version: 0.4.0~alpha3.12+flat2+repo1-1+debug
 Section: Multimedia
 Maintainer: karx3
@@ -888,6 +871,23 @@ MD5sum: 309f0062eb231091c8f5660ceb64df77
 SHA1: 60ace8e6c3ae5c176264ca54f01d6efe8f2537f8
 SHA256: a5344cdc7a9ca548ea693682e618fe1c6c0ace1ee7a3a4d721c58486858ae81d
 SHA512: 17bca0ddbb2a460bf20465bc00c9bdead7796f3171f3d4782c48f60b7beb1350381d0bf8db50c8d2bb1de5f4bf036d322921c439854d0ece6e02987be3a88a14
+Description: Netflix, but from Temu.
+Name: Lunarflix
+Author: karx3
+Icon: https://karx3.github.io/repo/icons/lunarflix.png
+
+Package: com.karx3.lunaris.player
+Architecture: iphoneos-arm
+Version: 0.4.2
+Section: Multimedia
+Maintainer: karx3
+Installed-Size: 5468
+Filename: debs/com.karx3.lunaris.player_0.4.2_iphoneos-arm.deb
+Size: 2876524
+MD5sum: e55514a197bef3ef278a3a5e25766fc0
+SHA1: d589d40ef1a7dbbef5088cba6603f3bb63269c17
+SHA256: 5e225de3fa180ee5fd81e5b8b31170bc638151f2c93ac03d4f0d912801a112ff
+SHA512: 8cdea717d61fb6f0343c7c3af7d2e8dadb379dd2126940ae7510430e2fefe88303daa2b393db97a12785ed1e5242748cd0d50466c5a39d7faca3ff9e911cd955
 Description: Netflix, but from Temu.
 Name: Lunarflix
 Author: karx3
