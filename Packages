@@ -462,6 +462,24 @@ Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=iconbundle
 Sponsor: thebigboss.org <http://thebigboss.org>
 dev: nickf
 
+Package: com.githublegacy.app
+Architecture: iphoneos-arm
+Version: 1.1
+Section: Applications
+Maintainer: kitalev
+Installed-Size: 872
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/com.githublegacy.app_1.1_iphoneos-arm.deb
+Size: 334148
+MD5sum: 26af6e513ae2931d8f010730e4b63d2d
+SHA1: eeed2079382ef2251f82ca982006e0dc0cee2362
+SHA256: a1d03beade74341eddd6fd830935474f5b3a02c7713a45eb451dc4a4f5401e0e
+SHA512: c03cba336be2ba1cf2baecdd771e4c181a7023958344e897d79be552f43f54325d986f9eaa4fd672f0dee100ca201977d9a7518a383205817324fe5f87f92420
+Description: A lightweight GitHub client for iOS 5+ devices - browse repositories, read READMEs, and download releases.
+Name: GitHub Legacy
+Author: kitalev
+Icon: file:///Applications/GitHubLegacy.app/Icon-72@2x.png
+
 Package: com.hackyouriphone.funnycartoonironmanlivewallpaper
 Architecture: iphoneos-arm
 Version: 1.0
@@ -1343,6 +1361,30 @@ Author: playstationid <multitasking@me.com>
 Depiction: http://modmyi.com/info/zeppelintoyotasupralogopack.d.php
 Sponsor: ModMyi.com <http://modmyi.com/forums/index.php?styleid=31>
 
+Package: com.nin9tyfour.ffmpeg
+Architecture: iphoneos-arm
+Version: 2.6.1-1
+Priority: optional
+Section: Multimedia
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 28111
+Depends: firmware (>= 4.0)
+Conflicts: com.fizk.ffmpeg
+Filename: debs/com.nin9tyfour.ffmpeg_2.6.1-1.deb
+Size: 9451340
+MD5sum: 044e0b1c503f89a17ae6c045ba89f63f
+SHA1: d0d699064d76a849b4e4c2e68346c93153d85c25
+SHA256: 3667e03142e253d8b98052bb5906a4e02c27cfd16313df9e93e4018b049d136c
+SHA512: 85db9c79822000958336293fe38b3807c2fbf2d9d2016008a2f4198d5e0d5e9bca36e394db11c8cc38bbf2fdadfb25d3658a924142d4b8dfdda2cf700dbc9ca4
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ffmpegDp
+Description: ffmpeg video tools for iOS
+Tag: purpose::library, compatible::ios8
+Name: ffmpeg
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ffmpegDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+Author: nin9tyfour <nin9tyfour@gmail.com>
+dev: nin9tyfour
+
 Package: com.obscure.earthx
 Architecture: iphoneos-arm
 Version: 1.0
@@ -1541,6 +1583,24 @@ Sponsor: thebigboss.org <http://thebigboss.org>
 dev: rbtdigital
 Icon: file:///Applications/BatteryLife.app/AppIcon57x57.png
 
+Package: com.rg.artificiallyinteligient
+Architecture: iphoneos-arm
+Version: 1.0.0-1+debug
+Section: Tweaks
+Maintainer: Your Name
+Installed-Size: 476
+Depends: mobilesubstrate | com.saurik.substrate.safemode, firmware (>= 4.0), preferenceloader
+Filename: debs/com.rg.artificiallyinteligient_1.0.0-1+debug_iphoneos-arm.deb
+Size: 84556
+MD5sum: 3d5ad47c4f1be451125585db215c2da9
+SHA1: 5144f997b9a4f8f7aea63449cf7651379f1eca8d
+SHA256: 4fd7e3175ef2698ff656b21119bfeda38947b9cdbad54ee0aaffb61853832469
+SHA512: e7b3eb94efa4f7e8a7bff79401eb8d5136048d78074b3bb672a8eb50f200aa5aa720ac175107d7552ef99d186531323640232266e88b51a7fdfb96ee130f391b
+Homepage: https://example.com/artificiallyinteligent
+Description: A lightweight AI chatbot client for legacy jailbroken iOS devices (iOS 4.0+). Includes a SpringBoard long-press overlay, a Settings.app pane, and a standalone app (with a artificiallyinteligent:// URL scheme and a cross-tweak Darwin-notification API for other tweaks to call into). Connect to OpenAI-compatible APIs, Ollama, VoidAI, or custom providers.
+Name: Artificially Inteligent
+Author: Your Name
+
 Package: com.ridan.flusterless
 Architecture: iphoneos-arm
 Version: 0.9.4-75
@@ -1723,6 +1783,24 @@ Description: SoundCloud client for iOS 3
 Name: SoundWave
 Author: anazerka
 
+Package: com.steamsix.client
+Architecture: iphoneos-arm
+Version: 1.1.0
+Section: Applications
+Maintainer: SteamSix
+Installed-Size: 1456
+Depends: firmware (>= 6.0)
+Filename: debs/com.steamsix.client_1.1.0_iphoneos-arm.deb
+Size: 505310
+MD5sum: 7495aedecbb3ae04c49e7a3f2a036aea
+SHA1: 273daefd365febad298f8e2e54ac61bb828db82c
+SHA256: ef3b436492c27a8f335304f8c090fdb769e801c5cc4c92f2130a1dfeff61d355
+SHA512: 382f07a060a1c37b1c39eda9ead76958e4669a0713c7985afa29cc1d4ba62d57600d4926bfa666762477305bbc0164cfdeb7027401e490c6bb5ac8aca9a17cc3
+Description: Нативный клиент Steam для iOS 6 — вход по логину/паролю (Steam Guard), магазин со скриншотами/роликами/отзывами, библиотека, новости, достижения, друзья, мой профиль (аватар/о себе/приватность).
+Name: SteamSix
+Author: SteamSix
+Icon: file:///Applications/SteamSix.app/Icon@2x.png
+
 Package: com.tqm-mos.fontchococooky
 Architecture: iphoneos-arm
 Version: 1.0
@@ -1873,6 +1951,23 @@ Description: Veteris's little friend.
 Name: Veteris Helper
 Author: Victor
 Compatibility: iOS 5.0+
+
+Package: com.vlesscore.app
+Architecture: iphoneos-arm
+Version: 0.6.4-1
+Priority: optional
+Section: Networking
+Maintainer: notfence
+Depends: firmware (>= 5.0)
+Filename: debs/com.vlesscore.app_iphoneos-arm.deb
+Size: 11676094
+MD5sum: ee6cbb901926181a85a71d90fb856898
+SHA1: 5db8b77df5bf67778f227688a4edd5c5ba95f976
+SHA256: f2ebb0e0653afd809cba39f61ea1e9841622bfb3e8672cb1ef6895ab29330007
+SHA512: e12f328e67dda5f1e62d74b112970cdc259a101a7d4f24dea4420ba89187ebe91a12ae3f6e0c12be2761f9280b2b4adc18ce17d71a6bd8cc6e9e954c80fe9767
+Description: TCP proxy app for VLESS, Trojan, VMess, Shadowsocks and SOCKS5
+Name: vless-core
+Author: notfence
 
 Package: com.vsz.redeb
 Architecture: iphoneos-arm
@@ -2043,6 +2138,45 @@ Author: Preloading <me@preloading.dev>
 Depiction: https://cydia.preloading.dev/depictions/tubereplacer/1.0/
 Icon: file:///Library/PreferenceBundles/TubeReplacerPrefs.bundle/icon@full.png
 
+Package: dev.preloading.tubereplacer
+Architecture: iphoneos-arm
+Version: 2.0.73
+Section: Tweaks
+Maintainer: Preloading <me@preloading.dev>
+Installed-Size: 3616
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 5.0), firmware (<< 11.0)
+Conflicts: bag.xml.tuberepair
+Filename: debs/dev.preloading.tubereplacer_2.0.73.deb
+Size: 946878
+MD5sum: 3e5b20923f9e5bd624bdd8b1fc7f0254
+SHA1: 84fe989c0fd884004eb664983ba4cdf1a88df330
+SHA256: 9082e3e969a925b04a090ab3ca8f57246f4697abc350b8a47bc806fd4348bc3a
+SHA512: a2235a76cbd7b2791cbe36f360ad46cd92a8d1e080a83cd0a1a2820fca19116b9220288b013f52022875bdb4e197a8687ba13fbe4466a00d224a643afc3ce3bc
+Homepage: https://cydia.preloading.dev/depictions/tubereplacer/1.0/
+Description: A fix for YouTube with sign-in.
+Name: TubeReplacer
+Author: Preloading <me@preloading.dev>
+Depiction: https://cydia.preloading.dev/depictions/tubereplacer/1.0/
+Icon: file:///Library/PreferenceBundles/TubeReplacerPrefs.bundle/icon@full.png
+
+Package: dev.spytaspund.redalien
+Architecture: iphoneos-arm
+Version: 0.0.3
+Section: Tweaks
+Maintainer: spytaspund
+Installed-Size: 580
+Depends: mobilesubstrate, firmware (>= 3.0), com.nin9tyfour.ffmpeg
+Recommends: com.skyglow.tlsfix
+Filename: debs/dev.spytaspund.redalien_0.0.3_iphoneos-arm.deb
+Size: 120602
+MD5sum: 8442645bb0f07ba1cdfd7b7cebe61681
+SHA1: d8ed61bd5fe002c84a47f026ef0466d98e64df51
+SHA256: a8626cc63235f8dec8ddf76fddd6c85c6fc4e37957d1f88fd2441a48082f0a7b
+SHA512: ea7e20fa165f84c25ea1f5d1d4fa494dd42f2b83e7ce45e11c115ab39c32fd39208a6b6fd867511e25c1db074303e0364c50d3cfb0aa95ed12b39af6be63410b
+Description: Various fixes for AlienBlue and other Reddit clients.
+Name: RedAlien
+Author: spytaspund
+
 Package: gsmicon
 Architecture: iphoneos-arm
 Version: 4.0-2
@@ -2102,6 +2236,21 @@ SHA256: 228c43df4ddb58345b814a942b6590c17f986e6290cb3bebdd6eea77c45152ec
 SHA512: 725c2436cd31ee2d18ea358b3f09eff5ec1f5a48d8b717e1c192b72957b03e035e0d72ceb776c9e7e2f544cc453bcb967974446305956cf0cd71732ef17829ae
 Description: OpenSSL Libraries for version 1.1.1
 Name: OpenSSL 1.1.1 Libraries
+
+Package: local.featuredpreview
+Architecture: iphoneos-arm
+Version: 1.9.0~beta6
+Section: Tweaks
+Maintainer: Local
+Depends: mobilesubstrate, ai.akemi.appsyncunified, firmware (>= 6.0), firmware (<< 7.0)
+Filename: debs/native-featured_1.9.0-beta6_iphoneos-arm.deb
+Size: 31526466
+MD5sum: cb449f53274837bc93883069154df23a
+SHA1: 11f59f38f93165fff6f6ecf368d7c529481d76bd
+SHA256: aafe8767a1a85d40a90605637f17354a6bf94e657a8184037831e15cb2a6826a
+SHA512: 95f69b722073b34ad784c7774e88c8cfb386de6090dd906dfe2c1ea06d1a92a51ed76204094a410b67887088f4cef838dba8351c16ee1df4a1815c77a4c25ddb
+Description: Historical iOS 6 storefront with live Apple and Veteris search, native Veteris details and queue integration, iOS 6 home screen progress, historical charts and archived banners.
+Name: Native Featured Beta
 
 Package: neofetch
 Architecture: iphoneos-arm
@@ -2270,6 +2419,29 @@ Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=livepapers
 Sponsor: thebigboss.org <http://thebigboss.org>
 dev: porkholtlabs
 Icon: file:///Applications/LivePapers.app/Icon.png
+
+Package: org.thebigboss.auxo
+Architecture: iphoneos-arm
+Version: 1.4-2
+Section: Tweaks
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 2127
+Depends: firmware (>= 5.1), mobilesubstrate, preferenceloader, applist
+Filename: debs/org.thebigboss.auxo_1.4-2_iphoneos-arm.deb
+Size: 1953830
+MD5sum: 20972239f29ddfa76243ad7854ac4b1b
+SHA1: 767cfea507313fb7c97b1159dc7efd924662b4fd
+SHA256: 007f696fce3d9e5b5ac7e852cfdaebe2a0580e47f108ca2bf1b7369a5eeb2335
+SHA512: 9758062483afaa06f1e0eb31c650a577af9232fef8153181beee1c2b3a1823609428bcce3ccbaca38bdab64f72596d3e537d8d67ee152aad50469032fc228819
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=auxoDp
+Description: A fantastic re-imagined multitasking bar!
+Tag: cydia::commercial, purpose::extension
+Author: A3tweaks <A3tweaks@gmail.com>
+Name: Auxo
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=auxoDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: a3tweaks
+Icon: file:///Library/PreferenceLoader/Preferences/AuxoIcon@2x.png
 
 Package: org.thebigboss.blurriedncbackground
 Architecture: iphoneos-arm
@@ -2659,6 +2831,24 @@ Author: chpwn
 Sponsor: Cydia.vn Blog's <http://cydia.vn/>
 Depiction: http://cydia.gsm.vn/t2238/
 Icon: file:///Library/PreferenceLoader/Preferences/Zephyr@2x.png
+
+Package: vn.roza.app
+Architecture: iphoneos-arm
+Version: 1.7.3
+Section: Social
+Maintainer: Roza
+Installed-Size: 8716
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/vn.roza.app_1.7.3_Zalo_Rounded_iphoneos-arm.deb
+Size: 6872478
+MD5sum: 5bb501dcaad0512bd97e41de59bf3ac1
+SHA1: 48b099b27b09f3a20e2d09057c3496abfd20bfb2
+SHA256: c60bc321c2c1603c41e55348f778043ed3d1a20c23fdd2b0aba6b2611de543ad
+SHA512: 80ff21e1f621b24b8257204585f8268af43d03423ce55404ef3ab65a58dd6e1bbf3c44fae31b20bf9a29f6618672bb3fd59eed4f16952bb5e86ad12d3cb6242c
+Description: Nhan tin Zalo tren iPhone / iPad iOS 5 / iOS 6 (ung dung khong chinh thuc, dang nhap nhu Zalo Web).
+Name: Roza
+Author: Roza
+Icon: file:///Applications/Roza.app/Icon@2x.png
 
 Package: xz
 Architecture: iphoneos-arm
