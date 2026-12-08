@@ -654,6 +654,25 @@ Name: SleepFX
 Author: Malcolm Hall <repo@hackyouriphone.org>
 Depiction: http://repo.hackyouriphone.org/depiction/depiction.php?filename=sleepfx
 
+Package: com.himais0giiiin.ytnine
+Architecture: iphoneos-arm
+Version: 1.4
+Section: Multimedia
+Maintainer: himais0giiiin
+Installed-Size: 3320
+Depends: firmware (>= 6.0)
+Filename: debs/com.himais0giiiin.ytnine_1.4.deb
+Size: 1446296
+MD5sum: 926cc2774fa46fb05db83570d2e3e395
+SHA1: 1627d2263c0fc95269ce62664c2ad9388c6ac64d
+SHA256: e9cfc515a0ae12c22229422d24e49bebdba977b32afe2dade59ebb1d569c0b76
+SHA512: b947d26f9f7fddfe775be6cbfd067787c0ff33ebb1d116f98586b5083495b00fa2cd25edcff4a832ec2c21c0fcebd3e2873712e0fac3c803fcfc3bd0882e0066
+Description: The newly redesigned YouTube client for iOS 6 through 9.
+Tag: purpose::uikit
+Name: YTNine
+Author: himais0giiiin
+Icon: https://cydia.himais0giiiin.com/icons/ytnine.png
+
 Package: com.ia.iconbounce
 Architecture: iphoneos-arm
 Version: 3.0.0-1
@@ -1181,6 +1200,22 @@ Description: A script that fixes the iFile and MTerminal icons on iOS 6 and belo
 Author: Uniq <joey.t.reinhart@gmail.com>
 Name: iFile/MTerminal icon fix
 
+Package: com.lukezgd.dropbear
+Architecture: iphoneos-arm
+Version: 1.0.3
+Section: System
+Maintainer: LukeZGD
+Depends: openssh
+Conflicts: com.lcampbell0x.dropbear
+Filename: debs/com.lukezgd.dropbear_1.0.3.deb
+Size: 1272234
+MD5sum: e26a75d00b913e69e5fbcfc3aff06215
+SHA1: d5189cb1ad3ccc9bf53861b0c0bba88ea5fb5bbe
+SHA256: 2ba04d2d0ea13d0b0ca6f75066a27ab04087588d1316da8d2c3c441ed393aa03
+SHA512: 691c9bdf49ee5214aa81f1db46f14c70f5bea1df494c9b76eae7065c4790ad25e5acd796391f675e423e9963000f2aac75e3b8ad9ea223ab5fffbe55303b09da
+Description: Dropbear SSH for 32 and 64 bit devices. Use with an SSH tunnel to SSH via USB (Wi-Fi SSH is not enabled by default.)
+Name: Dropbear
+
 Package: com.mathieubolard.killbackground
 Architecture: iphoneos-arm
 Version: 1.3.1-7
@@ -1502,6 +1537,26 @@ Description: A fix for iOS's Facebook system integration
 Name: FBIntegrationFix
 Author: Pod
 
+Package: com.podpod123.gsaport
+Architecture: iphoneos-arm
+Version: 2.5.1-3+debug
+Section: Tweaks
+Maintainer: Pod <pod@podpod123.com>
+Installed-Size: 5448
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 5.0), firmware (<< 9.0)
+Recommends: com.podpod123.fmipregx
+Filename: debs/com.podpod123.gsaport_2.5.1-3+debug.deb
+Size: 2391668
+MD5sum: 13100efe1420ffbb883f301596bf6d69
+SHA1: 27ad0e542c53c78063ac909bfb6bfed09f930450
+SHA256: 5bb9ddd5a1d7ff1432d2ce85dcc2226a1d5662807ef067e19c258fc3e7c15e25
+SHA512: 5c7fb76e7074425c0676718a2fd409becf9933e22e2cb35db4d62ae2534ffa7ebc2ae1da3d40d710af400e9ca49094155cc273918580ba68512f7a1818a914c2
+Description: Brings Apple's GrandSlam Authentication protocol to iOS versions prior to iOS 9. Fixes Apple ID login related endpoints that contain your account credentials. After you receive your verification code, enter ONLY that in the password field. You do NOT need to enter it after your password. WILL NOT WORK WITH SMS VERIFICATION!! APPLE TRUSTED DEVICE VERIFICATION ONLY!!!
+Name: GSAPort
+Author: Pod <pod@podpod123.com>
+Icon: http://repo.podpod123.com/icons/com.podpod123.gsaport.png
+Depiction: http://repo.podpod123.com/depictions/com.podpod123.gsaport.html
+
 Package: com.podpod123.mapsphotosfix
 Architecture: iphoneos-arm
 Version: 1.0-2+debug
@@ -1658,6 +1713,23 @@ Description: An awesome MobileSubstrate tweak!
 Name: BlueTweetyIG
 Author: sfproj
 
+Package: com.shiro.daemon
+Architecture: all
+Version: 1.3.0-stable
+Priority: optional
+Section: Networking
+Maintainer: sqmrak
+Depends: firmware (>= 5.0), firmware (<< 12.0) | ellekit
+Filename: debs/com.shiro.daemon_1.3.0-stable.deb
+Size: 8009562
+MD5sum: eb7e94fd527b3d985d9b6f3e1c10a5ce
+SHA1: 7a8116b7bfeef1b82205b824d561917a77995513
+SHA256: 789fdb3585958f5e113f00afa5b3533e28ddcbd3e7f53467173a1dfce8dd7a29
+SHA512: 59dbac7d52b7dfa29df3025a42701ed6c211cbfca40e782f586e14796e4b607910c5bb8e59ae7f0a82115a710dedd074d39ac00d5779c0050effafe0f82a3459
+Description: Cloudflare WARP client for jailbroken iOS 5 and later
+Name: Shiro
+Author: sqmrak
+
 Package: com.skyglow.assistantx
 Architecture: iphoneos-arm
 Version: 0.0.1
@@ -1783,6 +1855,26 @@ Description: SoundCloud client for iOS 3
 Name: SoundWave
 Author: anazerka
 
+Package: com.sqmrak.yozora.armv7
+Architecture: all
+Version: 2.2.0-stable
+Priority: optional
+Section: Networking
+Maintainer: sqmrak
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Conflicts: com.sqmrak.yozora
+Replaces: com.sqmrak.yozora
+Filename: debs/com.sqmrak.yozora.armv7_2.2.0-stable.deb
+Size: 67403066
+MD5sum: ed4b5d3c17b2050ee9eb77bacc1c036b
+SHA1: 95b52555397e4fc5b449ee7b3309a2363975dd7e
+SHA256: 09b5aceb4941df94d76f3ca73b4519f7117b522d195f6c0679271df13dee74d3
+SHA512: f21f4c8995891f2fe84153575c0831e8433705f175a3b53e5197b2c66803fb0b072290b3b00e5aefa94a8fac76a34768d6f2b77358c6cfac8dbe9598eb2eeca4
+Description: web browser with an own webkit engine for jailbroken iOS 5 to 10, 32-bit devices and 64-bit ones up to iOS 10 (armv7)
+Name: Yozora (armv7)
+Author: sqmrak
+License: GPL-3.0-only
+
 Package: com.steamsix.client
 Architecture: iphoneos-arm
 Version: 1.1.0
@@ -1834,6 +1926,42 @@ Description: Background Playback for YouTube 1.0.0+
 Name: YTBackground
 Author: Tuanem
 
+Package: com.unlocalsend.ios6
+Architecture: iphoneos-arm
+Version: 0.5.7
+Section: Utilities
+Maintainer: leo vza
+Installed-Size: 1924
+Depends: firmware (>= 6.0)
+Filename: debs/com.unlocalsend.ios6_0.5.7.deb
+Size: 1026046
+MD5sum: 30f805c92c48c1b7eec6478795a7e6ef
+SHA1: 71b203bfe2d2f71b322927e38530960a6c32accc
+SHA256: 65cab37d701db2ecb18dee5b1e7c8b99b16e8a37acebb7b86c0114b9d1465dcc
+SHA512: 298ac461e44f4cedc0535d8c0176d688a9518503c3aec40192cced3201f91006350edbf8ccebde28c53133466f0ee03f375866887a616172a19e7b5bd06e2a06
+Description: LocalSend pour iOS 6 (media + langues en, ru, uk)
+Name: LocalSend 6
+Author: leo vza
+
+Package: com.victorlobe.appstorefix
+Architecture: iphoneos-arm
+Version: 3.1
+Section: Tweaks
+Maintainer: Victor <contact@victorlobe.me>
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.skyglow.itunesstorex, net.nekokawa.appstorefix
+Filename: debs/com.victorlobe.appstorefix_3.1.deb
+Size: 74688
+MD5sum: 5c553df898591671730a3707660d5e14
+SHA1: f6901c2a58fd86352be64b333811e272dfef1d51
+SHA256: cbf46a586c9d1d9f78ebdc0f66bd0449149701e32aafcd722ae83cb200ee2f59
+SHA512: 28f6b99f1773216eaefaa72ad570e4c24965c177cc4752c22639380f057bbb59e41cf8f3af0850b69343f138d435c286eb38d7e5eb8d803ed28b13622a4bc2e4
+Description: Fixes the App Store, iTunes Store, iBooks and Podcasts on iOS 3,5 and 6!
+Name: AppStoreFix
+Author: Victor <contact@victorlobe.me>
+Depiction: http://repo.victorlobe.me/depictions/depiction.html?id=com.victorlobe.appstorefix
+
 Package: com.victorlobe.fixmyfriends
 Architecture: iphoneos-arm
 Version: 1.0.0
@@ -1851,6 +1979,25 @@ Description: Fixes Find My Friends on iOS 5 and 6.
 Name: FixMyFriends
 Author: Victor
 Depiction: http://repo.victorlobe.me/depictions/depiction.html?id=com.victorlobe.fixmyfriends
+
+Package: com.victorlobe.googlefix
+Architecture: iphoneos-arm
+Version: 2.0.1
+Section: Tweaks
+Maintainer: Victor
+Installed-Size: 400
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.victorlobe.googlefix_2.0.1.deb
+Size: 126176
+MD5sum: 0faa70f0717e6ebe81da64392eed0408
+SHA1: cd59fcad4203e8380c931e10f665395448f8beae
+SHA256: 11e4463b6ed0ff505e7d45fa2ae95e3ee9a320b2a635acf20297497b33e56e4f
+SHA512: 720b9401992c965f3a8fdec557b0b6b8a1c4f85803f14d846cb0d4649a15da8496b8047b71a9c99859b10030c5d448c0ef6ab5ddd7356a3304c54305806b1d8d
+Description: Fixes Google on iOS 6
+Name: GoogleFix
+Author: Victor
+Icon: file:///Library/Application%20Support/com.victorlobe.googlefix/icon.png
+Depiction: http://repo.victorlobe.me/depictions/depiction.html?id=com.victorlobe.googlefix
 
 Package: com.victorlobe.icloudmailfix
 Architecture: iphoneos-arm
@@ -1890,6 +2037,24 @@ Name: PinterestFix
 Author: Victor
 Depiction: http://repo.victorlobe.me/depictions/depiction.html?id=com.victorlobe.pinterestfix
 
+Package: com.victorlobe.pinterestfix
+Architecture: iphoneos-arm
+Version: 2.0.1
+Section: Tweaks
+Maintainer: Victor <contact@victorlobe.me>
+Installed-Size: 400
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.victorlobe.pinterestfix_2.0.1.deb
+Size: 106388
+MD5sum: 20165872f62e9bb4ef6966ecc3277181
+SHA1: 8c290d30ed892a88e42fab215a3ea8dd321708ed
+SHA256: 27e47776ebc56d29aaec3bffa0735f0054c41b33c699d3901346c33079adbcaa
+SHA512: 737e47dbeebaa2c92c04adf288f8cdf619a59815c3004c12b77aab57de58d50eef2a47e9996159d85d99d435b5b87f5d41e8a6046278f45e4af7ed64247f84bc
+Description: Fixes Pinterest on iOS 5+
+Name: PinterestFix
+Author: Victor <contact@victorlobe.me>
+Depiction: http://repo.victorlobe.me/depictions/depiction.html?id=com.victorlobe.pinterestfix
+
 Package: com.victorlobe.safarioldreddit
 Architecture: iphoneos-arm
 Version: 1.0.0-1+debug
@@ -1908,6 +2073,26 @@ Name: SafariOldReddit
 Author: Victor
 Depiction: http://repo.victorlobe.me/depictions/depiction.html?id=com.victorlobe.safarioldreddit
 
+Package: com.victorlobe.veteris.ios2patcher
+Architecture: iphoneos-arm
+Version: 1
+Priority: optional
+Section: System
+Maintainer: Victor <contact@victorlobe.de>
+Installed-Size: 88
+Pre-Depends: ldid
+Depends: firmware (>= 2.0), firmware (<= 2.2.1)
+Filename: debs/com.victorlobe.veteris.ios2patcher_1.deb
+Size: 10864
+MD5sum: 2e27c9b192d8c48aa5c7f8c22ce1e278
+SHA1: 007fa6584a3ed995d465f874550d5435b29a72a5
+SHA256: 47f2ca3500c53b8c7dcd42786efe62cff7b9c2052df21b7646494276c2c7b4a9
+SHA512: 474a1d444b92d61320a3a5020e20a4f4c45fbe12edda7e8314acd38f46a63ba018ae108363eb1e734ad69f523a041ba187442d1a2bc1b24dc1531848c77729d8
+Description: MobileInstallation patch for iOS 2!
+Name: Veteris iOS 2 Patcher
+Author: Victor Lobe
+Depiction: http://repo.victorlobe.me/depictions/depiction.html?id=com.victorlobe.veterisios2patcher
+
 Package: com.victorlobe.veteris
 Architecture: iphoneos-arm
 Version: 2.1.10
@@ -1923,6 +2108,29 @@ MD5sum: cce17e81079afc509d9011acdc10a1ff
 SHA1: 0639331498693fba070d4fa642f2ecf7a7c3f2f5
 SHA256: 3d68277a09464e80060866f03cb0a984bd9acb6d6b9a5c3500d7275e7a3288bf
 SHA512: 95bdaec9a520d6d21762599464336f7f380fb87bd2dc96094a9b27f8274cf774aecfb57740ff056f10f5d267e6a7afd1062babe29cb0f96bce01e597e925a198
+Homepage: http://www.veteris.victorlobe.me/
+Description: Welcome back!
+Name: Veteris
+Author: Victor
+Icon: file:///Applications/Veteris.app/AppIcon57x57@2x.png
+Depiction: http://repo.victorlobe.me/depictions/depiction.html?id=com.victorlobe.veteris
+Compatibility: iOS 5.0+
+
+Package: com.victorlobe.veteris
+Architecture: iphoneos-arm
+Version: 4.1
+Section: Utilities
+Maintainer: Victor
+Installed-Size: 6380
+Depends: firmware (>= 5.0), com.victorlobe.veterishelper
+Conflicts: com.ixmoe.1pwn.veteris, moe.yzu.veterishelper
+Replaces: com.ixmoe.1pwn.veteris, moe.yzu.veterishelper
+Filename: debs/com.victorlobe.veteris_4.1.deb
+Size: 3303528
+MD5sum: a2d8025cf904b61c111692c96516bbf1
+SHA1: 16d63fc54439264e7c0dbe7b89c8ef2ea5964a5f
+SHA256: 1d2aed85ebb13f51ec7e6868e7d6847dc382f94dea6818e154b49297ceda4d1c
+SHA512: 9f7d9f6ae5980f4719791ae3d71d1d1b49da5214ccbcb55b9f13106de56159ab9b8c5b1a06c53905e45114b763907aaba7f9be5f7a4e5b92cccb7177b1756e29
 Homepage: http://www.veteris.victorlobe.me/
 Description: Welcome back!
 Name: Veteris
@@ -1951,6 +2159,48 @@ Description: Veteris's little friend.
 Name: Veteris Helper
 Author: Victor
 Compatibility: iOS 5.0+
+
+Package: com.victorlobe.veterishelper
+Architecture: iphoneos-arm
+Version: 1.3
+Section: Utilities
+Maintainer: Victor
+Installed-Size: 248
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.ixmoe.1pwn.Veteris, moe.yzu.veterishelper
+Replaces: com.ixmoe.1pwn.Veteris, moe.yzu.veterishelper
+Filename: debs/com.victorlobe.veterishelper_1.3.deb
+Size: 49428
+MD5sum: 5688a3be682ebe2e1fdf5291128143a9
+SHA1: 3fc30e51a45dce6999e059e3d2952ff4f3d1b069
+SHA256: 77e80e39f0c87d3f7f4a88612aa8e9132ec0e38e26c4017f79f7a694bae335a1
+SHA512: dd73fef3289709f8d0cc78eb10ee235d4eff4d5a1e90043255c90b63333eaebc6cd02f4087abeca5de9d8b1e9075a237fa4dd8d7ad8d184131b7a48f3337612d
+Homepage: http://www.veteris.victorlobe.me/
+Description: Veteris's little friend.
+Name: Veteris Helper
+Author: Victor
+Compatibility: iOS 5.0+
+
+Package: com.victorlobe.veterislite
+Architecture: iphoneos-arm
+Version: 1.1
+Section: Utilities
+Maintainer: Victor
+Installed-Size: 1920
+Depends: firmware (>= 2.0)
+Filename: debs/com.victorlobe.veterislite_1.1.deb
+Size: 677932
+MD5sum: 0b8411dd9ed35520f3238c207f0ffcd9
+SHA1: 183cd38033e67499988a1e451bc337f7b61a93e7
+SHA256: bcbf23f0576493f53450815d4d4e96ac00140d5852e935b060af9768c867aeba
+SHA512: ed061605416d3e56b715e91706aee421e95545631d31b176a03c8bc3c03c856d6486e7f0924ae314372bd96ca6662535d27cba286b652661aa5541f30352a00d
+Homepage: http://www.veteris.victorlobe.me/
+Description: Veteris for iOS 2-4!
+Name: Veteris Lite
+Author: Victor
+Icon: file:///Applications/VeterisLite.app/Icon@2x.png
+Depiction: http://repo.victorlobe.me/depictions/depiction.html?id=com.victorlobe.veterislite
+Compatibility: iOS 2.0+
 
 Package: com.vlesscore.app
 Architecture: iphoneos-arm
@@ -2140,6 +2390,27 @@ Icon: file:///Library/PreferenceBundles/TubeReplacerPrefs.bundle/icon@full.png
 
 Package: dev.preloading.tubereplacer
 Architecture: iphoneos-arm
+Version: 2.0.0
+Section: Tweaks
+Maintainer: Preloading <me@preloading.dev>
+Installed-Size: 2984
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 5.0), firmware (<< 11.0)
+Conflicts: bag.xml.tuberepair
+Filename: debs/dev.preloading.tubereplacer_2.0.0.deb
+Size: 755364
+MD5sum: 95fa756c615548b758e974e3cbd3f3ba
+SHA1: b4de4eb43961bda350cb344ac7e8c35348a251c1
+SHA256: 2bbb278757797699069616a8c14721816c70c5f22ee00c643baa73fbbb310890
+SHA512: 498002cec4cca9f7fd10de1687b7ea6bd6f472c4780e3ff77f1ef940d5433f16f2356695609e32667dacecb045b3e17118c473a0c6e3f0837ac5d2d6eb832880
+Homepage: https://cydia.preloading.dev/depictions/tubereplacer/1.0/
+Description: A fix for YouTube with sign-in.
+Name: TubeReplacer
+Author: Preloading <me@preloading.dev>
+Depiction: https://cydia.preloading.dev/depictions/tubereplacer/1.0/
+Icon: file:///Library/PreferenceBundles/TubeReplacerPrefs.bundle/icon@full.png
+
+Package: dev.preloading.tubereplacer
+Architecture: iphoneos-arm
 Version: 2.0.73
 Section: Tweaks
 Maintainer: Preloading <me@preloading.dev>
@@ -2176,6 +2447,23 @@ SHA512: ea7e20fa165f84c25ea1f5d1d4fa494dd42f2b83e7ce45e11c115ab39c32fd39208a6b6f
 Description: Various fixes for AlienBlue and other Reddit clients.
 Name: RedAlien
 Author: spytaspund
+
+Package: fr.leo.iconshade
+Architecture: iphoneos-arm
+Version: 1.1
+Section: Utilities
+Maintainer: leovza
+Installed-Size: 832
+Depends: firmware (>= 6.0), mobilesubstrate
+Filename: debs/fr.leo.iconshade_1.1.deb
+Size: 495436
+MD5sum: 8350e7777e086fe1f60762e7d5db80fd
+SHA1: e686fc42d5a2e24575aac9e94238bca79a3f2ca4
+SHA256: b199d16a4d94cc04c0d7decf6bb431280611b0ee21bf76a387f15f556e379856
+SHA512: 16fb769b8e65b300e6ae287cdbfc9084124fa1754a37cb75d4b8ea34b19e01bacd20ce258d31eb1f075bdd4128f3a2c6c5d6d860c60e26563043d7814755ec51
+Description: Fixes apps whose icon shows up square on the iOS 6 home screen: resizes it and gives it the original iOS 6 look (rounded mask, gloss, shadow) taken from SpringBoard itself. App on the home screen, no theme needed.
+Name: IconShade
+Author: leovza
 
 Package: gsmicon
 Architecture: iphoneos-arm
@@ -2236,6 +2524,60 @@ SHA256: 228c43df4ddb58345b814a942b6590c17f986e6290cb3bebdd6eea77c45152ec
 SHA512: 725c2436cd31ee2d18ea358b3f09eff5ec1f5a48d8b717e1c192b72957b03e035e0d72ceb776c9e7e2f544cc453bcb967974446305956cf0cd71732ef17829ae
 Description: OpenSSL Libraries for version 1.1.1
 Name: OpenSSL 1.1.1 Libraries
+
+Package: me.lululab.prefs
+Architecture: iphoneos-arm
+Version: 1.0.0
+Section: Tweaks
+Maintainer: lululab
+Installed-Size: 264
+Depends: preferenceloader
+Filename: debs/me.lululab.prefs_1.0.0.deb
+Size: 205426
+MD5sum: 23ab9833063e4c59aec1adb22cf0eade
+SHA1: 8d16c6b0739f1aeec5e071a2512ecb0f318939c4
+SHA256: 91080a7297047d8e496f3b8ca19e528a31bbbd6655fcc36efedc1af40fdd9c83
+SHA512: bd363f581b65621231ba39132f37390bd2536190faa4486e03f78a322f9329c19e7ec795bbbfcd52aff2ec783dfdb1280724618e385f93396342e4b5c20a5a45
+Description: All your lululab tweak settings in one place in Settings. Installed automatically with your first lululab package.
+Name: Lululab Settings
+Author: lululab
+
+Package: me.lululab.stbridge
+Architecture: iphoneos-arm
+Version: 1.0.0
+Section: Tweaks
+Maintainer: lululab
+Installed-Size: 136
+Depends: firmware (>= 6.0), mobilesubstrate (>= 0.9.5000), applist, me.lululab.prefs, libssl3 (>= 3.0.0)
+Conflicts: com.skyglow.tlsfix, com.tlsfix, cy+cpu.arm64
+Filename: debs/me.lululab.stbridge_1.0.0.deb
+Size: 29994
+MD5sum: 27a62b5c91e797666d35b7b2156eab6c
+SHA1: 02f7084230380bfe5dedbdb228c62b58c699667a
+SHA256: 4bf1c9986abbbb30bdf0a1cfd1dce5ed025a6b997ae6d02db72d2d226dae5d82
+SHA512: 2ac7b493285d2ada2af56ef55710f8e88f003d1dc517ff907c03f5a924d397d8ad23159694cc766775be552c9f507224a3a195e95b1bdb7c3347ea59ac958575
+Description: Get your apps back online. Apps that stopped connecting to their servers work again, and you choose which ones use it in Settings > lululab.
+Name: Secure Bridge
+Author: lululab
+
+Package: me.lululab.wk
+Architecture: iphoneos-arm
+Version: 1.0.0
+Section: Tweaks
+Maintainer: lululab
+Installed-Size: 93124
+Depends: firmware (>= 6.0), firmware (<< 8.0), mobilesubstrate, preferenceloader, applist, me.lululab.prefs, me.lululab.stbridge (>= 1.0.0) | com.skyglow.tlsfix, libssl3 (>= 3.0.0), me.lululab.libvlc
+Recommends: com.ps.emojiportlegacy
+Conflicts: cy+cpu.arm64
+Filename: debs/me.lululab.wk_1.0.0.deb
+Size: 24307824
+MD5sum: 29fb9fd5e8c1eb43bfa61ca63bead3f7
+SHA1: 4cb2e90e07884a3465498d8c200adbed5ae5d8c3
+SHA256: ce23f24d898f22cddc5364ccef1864472158560de83a2721eee855cb56b24063
+SHA512: 271005f24b61d207da8b4703a070eb2dd2efc491ac8b155bb4b982ebbec491d4925f4d12023420fe259fc012532d3c5be72f04a1a9b1457de8c5f516da5e0bfb
+Description: Bring today's web back to your iOS 6 device. Sites that stopped loading or look broken in Safari work again. Very heavy web apps can still crash the browser, since memory is limited.
+Name: Web Port
+Author: lululab
 
 Package: local.featuredpreview
 Architecture: iphoneos-arm
@@ -2356,6 +2698,25 @@ Author: nekokawa
 
 Package: openssh
 Architecture: iphoneos-arm
+Version: 6.7p1-13
+Priority: important
+Section: Networking
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 4736
+Pre-Depends: dpkg (>= 1.14.25-8)
+Depends: openssl
+Filename: debs/openssh_6.7p1-13_iphoneos-arm.deb
+Size: 2374424
+MD5sum: 94faf9f2f78ba05a88a4e24d1071bbec
+SHA1: 18ba8bd4fc0a626d71942da0e168ef993866d60f
+SHA256: ced4f15ca2181ba55c5812d331a266fdc98a6a487648bfa10ccfe60d75bb0140
+SHA512: 42c00a092a811b391b951cc058c428d4cc072ee859952f1e5e4c1a06ea43580620bd4d2174fe612efb4feca3fe0db955de853955397b00ae3061cd7ee219189c
+Description: secure remote access between machines
+Name: OpenSSH
+Depiction: http://cydia.saurik.com/info/openssh/
+
+Package: openssh
+Architecture: iphoneos-arm
 Version: 8.3-1
 Priority: important
 Section: Networking
@@ -2372,6 +2733,23 @@ SHA512: 4ce673b14515f2606bcf626df559377e508ac54207b8fc772231f7e9bea5411ca05dac75
 Description: secure remote access between machines
 Name: OpenSSH
 Depiction: http://cydia.saurik.com/info/openssh/
+
+Package: openssl
+Architecture: iphoneos-arm
+Version: 0.9.8zg-13
+Priority: standard
+Section: Security
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 6164
+Pre-Depends: dpkg (>= 1.14.25-8)
+Filename: debs/openssl_0.9.8zg-13_iphoneos-arm.deb
+Size: 2601756
+MD5sum: fb8674cf3cdb9f6f9b6fe66fafec5e1f
+SHA1: 7fc0e0efceed82d9c8e03724d214f69402a47382
+SHA256: e04474cc38a7516f0b3c9330117bb10bd7df3c71a81e3368195f87f4bc20ec13
+SHA512: abc525ea8735bc4c82820ac1a11a9a0df7b5271d91781029b180bdc8255b4a5ce08bef19050dea3223437a1eea0c1f9901b3ff584f27b6f3de68e0086a6522dc
+Description: SSL library and cryptographic tools
+Name: OpenSSL
 
 Package: org.coolstar.recordmyscreenapp
 Architecture: iphoneos-arm
