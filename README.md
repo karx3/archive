@@ -1,13 +1,27 @@
-# Karxe's Repo
+# Kane's Repo
 
-Welcome to my personal Cydia repository, a custom-curated archive for vintage iOS jailbreak tweaks.
+A personal archive of old jailbreak tweaks for legacy iOS.
 
-### Purpose
-This repository serves as a centralized backup for essential `.deb` packages and legacy tweaks, specifically optimized for **iOS 6** and **iOS 7**. 
+![Legacy iOS](https://img.shields.io/badge/iOS-6%20%2F%207-181717?style=flat&logo=apple&logoColor=white)
+![Cydia](https://img.shields.io/badge/Cydia-8B694B?style=flat)
+![Melder](https://img.shields.io/badge/Melder-8055B5?style=flat)
 
-### 🛠️ Repository Details
-* **Cydia URL:** `https://karx3.github.io/repo/`
-* **Compatibility:** iOS 6.x.x $\rightarrow$ iOS 7.x.x
-* **Maintained by:** Karxe
+---
 
-*Preserving legacy iOS jailbreaking.*
+## Repository
+
+Add the following URL to Cydia or Melder:
+
+```text
+https://karx3.github.io/repo/
+```
+
+[![Add to Cydia](https://img.shields.io/badge/Add_to_Cydia-8B694B?style=for-the-badge)](https://cydia.saurik.com/api/share#?source=https://karx3.github.io/repo/)
+
+---
+
+## Compatibility
+
+Mainly intended for iOS 6 and iOS 7. Compatibility depends on the individual package.
+
+All credit goes to the original developers.
