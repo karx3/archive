@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Generated repository indexes
+/Packages
+/Packages.gz
+/Packages.bz2
+/repo.conf
+
+# Temporary files
+*.tmp
+*.bak
