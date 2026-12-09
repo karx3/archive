@@ -111,15 +111,32 @@ jobs:
           index.write_text('\n\n'.join(records) + '\n\n', encoding='utf-8')
           Path('.skipped-debs').write_text('\n'.join(skipped), encoding='utf-8')
           PY
-          sed -i \
-            -e 's/^Section: !CydiaVn-Tools$/Section: Tools/' \
-            -e 's/^Section: !GSMVN-Tools$/Section: Tools/' \
-            -e 's/^Section: !GSMVN-Themes$/Section: Themes/' \
-            -e 's/^Section: !CydiaVn-Apps$/Section: Apps/' \
-            -e 's/^Section: Hệ thống$/Section: System/' \
-            -e 's/^Section: Tweaks (HYI)$/Section: Tweaks/' \
-            -e 's/^Section: Themes (HYI)$/Section: Themes/' \
-            -e 's/^Section: Wallpaper (HYI)$/Section: Wallpaper/' Packages
+          # Normalize display sections without changing the original DEBs.
+          python3 - <<'PY'
+          from pathlib import Path
+          import unicodedata
+          index = Path('Packages')
+          aliases = {
+              '!CydiaVn-Tools': 'Tools',
+              '!GSMVN-Tools': 'Tools',
+              '!GSMVN-Themes': 'Themes',
+              '!CydiaVn-Apps': 'Applications',
+              'Apps': 'Applications',
+              'Addons (NotificationCenter)': 'Addons',
+              'Addons (Zeppelin)': 'Addons',
+              'Hệ thống': 'System',
+              'Tweaks (HYI)': 'Tweaks',
+              'Themes (HYI)': 'Themes',
+              'Wallpaper (HYI)': 'Wallpaper',
+          }
+          lines = index.read_text(encoding='utf-8').splitlines(keepends=True)
+          for i, line in enumerate(lines):
+              if line.startswith('Section:'):
+                  section = unicodedata.normalize('NFC', line.split(':', 1)[1].strip())
+                  if section in aliases:
+                      lines[i] = 'Section: ' + aliases[section] + ('\n' if line.endswith('\n') else '')
+          index.write_text(''.join(lines), encoding='utf-8')
+          PY
           test -s Packages
           gzip -n -c Packages > Packages.gz
           bzip2 -c Packages > Packages.bz2
