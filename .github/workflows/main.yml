@@ -6,6 +6,7 @@ on:
     paths:
       - 'debs/**'
       - 'icons/**'
+      - 'assets/**'
       - 'CydiaIcon.png'
       - 'Release'
       - 'README.md'
@@ -50,17 +51,68 @@ jobs:
           rm -rf .github
           rm -f Packages Packages.gz Packages.bz2 repo.conf .gitignore
           find . -type f \( -name .DS_Store -o -name Thumbs.db -o -name desktop.ini -o -name '._*' \) -delete
+          # Optional source-only organization; preserve published URLs.
+          if [ -f assets/CydiaIcon.png ]; then
+            test ! -e CydiaIcon.png || { echo 'Duplicate CydiaIcon.png'; exit 1; }
+            mv assets/CydiaIcon.png CydiaIcon.png
+          fi
+          if [ -d assets/icons ]; then
+            test ! -e icons || { echo 'Duplicate icons directory'; exit 1; }
+            mv assets/icons icons
+          fi
           test -s Release
           test -d debs
-          if command -v apt-ftparchive >/dev/null; then
-            apt-ftparchive packages debs > Packages
-          elif command -v dpkg-scanpackages >/dev/null; then
-            dpkg-scanpackages --multiversion debs /dev/null > Packages
-          else
+          # APT's archive parser may reject some old iOS packages.
+          # Keep the old generator's readable records, then try dpkg-deb
+          # independently for any missing package.
+          if ! command -v apt-ftparchive >/dev/null; then
             sudo apt-get update
             sudo apt-get install -y apt-utils
-            apt-ftparchive packages debs > Packages
           fi
+          if ! apt-ftparchive packages debs > Packages; then
+            echo '::warning::APT reported archive errors; checking each missing DEB'
+          fi
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib, subprocess
+          index = Path('Packages')
+          records = index.read_text(encoding='utf-8', errors='replace').strip()
+          records = records.split('\n\n') if records else []
+          indexed = {Path(line.split(': ', 1)[1]).resolve()
+                     for record in records for line in record.splitlines()
+                     if line.startswith('Filename: ')}
+          allowed_unreadable = {'debs/com.skyglow.assistantx_1.2.deb'}
+          skipped = []
+          for path in sorted(Path('debs').rglob('*.deb')):
+              if path.resolve() in indexed:
+                  continue
+              result = subprocess.run(['dpkg-deb', '-f', str(path)], capture_output=True, text=True, errors='replace')
+              control = result.stdout.strip()
+              fields = {line.split(':', 1)[0] for line in control.splitlines() if ':' in line and not line.startswith((' ', '\t'))}
+              if result.returncode or not {'Package', 'Version', 'Architecture'} <= fields:
+                  if path.as_posix() not in allowed_unreadable:
+                      raise SystemExit(f'Cannot index {path}: {result.stderr}')
+                  print(f'::warning::Keeping unreadable legacy DEB on disk, not in index: {path}')
+                  skipped.append(path.as_posix())
+                  continue
+              # Drop any stale repository-specific fields from DEBIAN/control.
+              clean = []
+              omit = False
+              for line in control.splitlines():
+                  if not line.startswith((' ', '\t')):
+                      omit = line.split(':', 1)[0].lower() in {'filename', 'size', 'md5sum', 'sha1', 'sha256', 'sha512'}
+                  if not omit:
+                      clean.append(line)
+              data = path.read_bytes()
+              clean.extend([f'Filename: {path.as_posix()}', f'Size: {len(data)}',
+                            f'MD5sum: {hashlib.md5(data).hexdigest()}',
+                            f'SHA1: {hashlib.sha1(data).hexdigest()}',
+                            f'SHA256: {hashlib.sha256(data).hexdigest()}'])
+              records.append('\n'.join(clean))
+              print(f'Recovered index record via dpkg-deb: {path}')
+          index.write_text('\n\n'.join(records) + '\n\n', encoding='utf-8')
+          Path('.skipped-debs').write_text('\n'.join(skipped), encoding='utf-8')
+          PY
           sed -i \
             -e 's/^Section: !CydiaVn-Tools$/Section: Tools/' \
             -e 's/^Section: !GSMVN-Tools$/Section: Tools/' \
@@ -97,8 +149,13 @@ jobs:
                       raise SystemExit(f'Invalid package hash: {path}')
               files.add(path.resolve())
           expected = {p.resolve() for p in Path('debs').rglob('*.deb') if p.is_file()}
-          if files != expected:
-              raise SystemExit(f'Index does not cover all DEBs: {expected - files}')
+          skipped_path = Path('.skipped-debs')
+          skipped = {Path(p).resolve() for p in skipped_path.read_text().splitlines() if p}
+          skipped_path.unlink()
+          if files != expected - skipped:
+              raise SystemExit(f'Index coverage mismatch: missing={expected - skipped - files}, unexpected={files - expected}')
+          if skipped:
+              print(f'::warning::{len(skipped)} unreadable legacy DEB(s) excluded from Packages; original files retained')
           print(f'Validated {len(records)} package entries / {len(files)} DEBs')
           if not Path('index.html').exists():
               release = Path('Release').read_text(encoding='utf-8')
