@@ -21,19 +21,17 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: cydia-pages
   cancel-in-progress: false
 
 jobs:
-  publish:
+  build:
     runs-on: ubuntu-24.04
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: read
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -167,6 +165,44 @@ jobs:
         uses: actions/upload-pages-artifact@v4
         with:
           path: ${{ runner.temp }}/cydia-site
+          name: github-pages
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: read
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Wait for Pages artifact to become visible
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages&per_page=100"
+          for attempt in $(seq 1 30); do
+            if count=$(gh api "$endpoint" --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length'); then
+              if [ "$count" = 1 ]; then
+                echo 'Pages artifact is ready.'
+                exit 0
+              elif [ "$count" -gt 1 ]; then
+                echo '::error::Multiple Pages artifacts; start a new workflow run rather than re-uploading in this run.'
+                exit 1
+              fi
+            fi
+            echo "Artifact not visible yet (attempt $attempt/30)"
+            sleep 3
+          done
+          echo '::error::Pages artifact is not visible yet. Re-run only the failed deploy job, or start a fresh workflow run.'
+          exit 1
       - name: Deploy repository
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages
