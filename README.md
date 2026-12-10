@@ -1,16 +1,15 @@
-# Kane's Archive
+# kane's archive
 
-An archive of legacy iOS packages and tweaks.
+an archive of legacy ios packages and tweaks.
 
 ![Legacy iOS](https://img.shields.io/badge/iOS-6%20%2F%207-181717?style=flat&logo=apple&logoColor=white)
 ![Cydia](https://img.shields.io/badge/Cydia-8B694B?style=flat)
-![Melder](https://img.shields.io/badge/Melder-8055B5?style=flat)
 
 ---
 
-## Repository
+## repository
 
-Add the following URL to Cydia or Melder:
+add the following url to Cydia:
 
 ```text
 https://karx3.github.io/archive/
@@ -19,9 +18,3 @@ https://karx3.github.io/archive/
 [![Add to Cydia](https://img.shields.io/badge/Add_to_Cydia-8B694B?style=for-the-badge)](https://cydia.saurik.com/api/share#?source=https://karx3.github.io/archive/)
 
 ---
-
-## Compatibility
-
-Mainly intended for iOS 6 and iOS 7. Compatibility depends on the individual package.
-
-All credit goes to the original developers.
