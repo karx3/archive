@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="An archive of legacy iOS packages and tweaks.">
+  <title>Kane's Archive</title>
+  <link rel="icon" type="image/png" href="CydiaIcon.png">
+  <style>
+    * { -webkit-box-sizing: border-box; box-sizing: border-box; }
+    main, section { display: block; }
+    html { min-height: 100%; background: #111827; }
+    body {
+      margin: 0; min-height: 100%; color: #f0f3ff;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 15px; line-height: 1.5;
+      background: #111827;
+      background: -webkit-radial-gradient(50% 0%, ellipse, #253052 0%, #111827 65%);
+      background: radial-gradient(ellipse at 50% 0%, #253052 0%, #111827 65%);
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 790px; margin: 0 auto; padding: 96px 24px 64px; }
+    .hero, .source { border: 1px solid #344261; -webkit-border-radius: 18px; border-radius: 18px; }
+    .hero {
+      padding: 34px; overflow: hidden; position: relative;
+      background: #263754;
+      background: -webkit-linear-gradient(120deg, #263b60, #343052);
+      background: linear-gradient(120deg, #263b60, #343052);
+    }
+    .hero:after { content: ""; display: block; clear: both; }
+    .repo-icon { float: right; width: 96px; height: 96px; margin: 0 0 0 24px; border: 1px solid #7180a3; -webkit-border-radius: 22px; border-radius: 22px; background: #384664; }
+    .hero h1 { margin: 5px 0 8px; font-size: 38px; letter-spacing: -1.3px; line-height: 1.15; font-weight: 700; }
+    .hero p { color: #d2daf0; margin: 0; font-size: 16px; }
+    .source { padding: 26px; margin-top: 16px; background: #1c263b; }
+    .label { display: block; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: #a7b7d4; margin: 0 0 8px; }
+    .url { display: block; width: 100%; margin: 0 0 22px; padding: 13px 14px; border: 1px solid #3a4b69; -webkit-border-radius: 10px; border-radius: 10px; background: #141d2e; color: #c6d8ff; font: 14px/1.5 Menlo, Monaco, Consolas, monospace; -webkit-user-select: text; user-select: text; overflow-wrap: break-word; word-wrap: break-word; }
+    .buttons { margin: 0 -5px; font-size: 0; }
+    .button-slot { display: inline-block; vertical-align: top; width: 33.3333%; padding: 0 5px; }
+    .button { display: block; text-align: center; text-decoration: none; font-size: 14px; line-height: 20px; font-weight: 600; padding: 14px 6px; -webkit-border-radius: 12px; border-radius: 12px; color: #fff; border: 1px solid transparent; }
+    .cydia { background: #375b9b; border-color: #5076b8; }
+    .sileo { background: #5265bc; border-color: #7183d8; }
+    .zebra { background: #3c4867; border-color: #556584; }
+    .button:hover, .button:focus { opacity: .88; outline: 2px solid #b6c9ff; outline-offset: 2px; }
+    .button:active { opacity: .7; }
+    @media (max-width: 560px) {
+      .wrap { padding: 34px 16px; }
+      .hero { padding: 22px; }
+      .hero h1 { font-size: 28px; letter-spacing: -.7px; margin-top: 2px; }
+      .hero p { font-size: 14px; }
+      .repo-icon { width: 64px; height: 64px; margin-left: 12px; -webkit-border-radius: 15px; border-radius: 15px; }
+      .source { padding: 18px; }
+      .button-slot { display: block; width: 100%; margin-top: 9px; }
+      .button-slot:first-child { margin-top: 0; }
+      .url { font-size: 12px; padding: 10px; margin-bottom: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap" role="main">
+    <section class="hero" aria-label="Repository information">
+      <img class="repo-icon" src="CydiaIcon.png" alt="Kane's Archive icon" onerror="this.onerror=null;this.src='assets/CydiaIcon.png';">
+      <h1>Kane's Archive</h1>
+      <p>An archive of legacy iOS packages and tweaks.</p>
+    </section>
+    <section class="source" aria-label="Add repository">
+      <h2 class="label">Repository URL</h2>
+      <code class="url">https://karx3.github.io/repo/</code>
+      <div class="buttons">
+        <div class="button-slot"><a class="button cydia" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://karx3.github.io/repo/">Add to Cydia</a></div>
+        <div class="button-slot"><a class="button sileo" href="sileo://source/https://karx3.github.io/repo/">Add to Sileo</a></div>
+        <div class="button-slot"><a class="button zebra" href="zbra://sources/add/https://karx3.github.io/repo/">Add to Zebra</a></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

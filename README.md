@@ -1,6 +1,6 @@
-# Kane's Repo
+# Kane's Archive
 
-A personal archive of old jailbreak tweaks for legacy iOS.
+An archive of legacy iOS packages and tweaks.
 
 ![Legacy iOS](https://img.shields.io/badge/iOS-6%20%2F%207-181717?style=flat&logo=apple&logoColor=white)
 ![Cydia](https://img.shields.io/badge/Cydia-8B694B?style=flat)
