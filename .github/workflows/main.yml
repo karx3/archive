@@ -137,6 +137,26 @@ jobs:
                       lines[i] = 'Section: ' + aliases[section] + ('\n' if line.endswith('\n') else '')
           index.write_text(''.join(lines), encoding='utf-8')
           PY
+          # Migrate self-hosted package icon URLs in the generated index only.
+          # Keep original archives and their hashes intact.
+          python3 - <<'PY'
+          from pathlib import Path
+          index = Path('Packages')
+          old_base = 'https://karx3.github.io/repo/'
+          new_base = 'https://karx3.github.io/archive/'
+          lines = index.read_text(encoding='utf-8').splitlines(keepends=True)
+          changed = 0
+          for i, line in enumerate(lines):
+              if line.startswith('Icon:'):
+                  field, value = line.split(':', 1)
+                  if value.lstrip().startswith(old_base):
+                      lines[i] = field + ':' + value.replace(old_base, new_base, 1)
+                      changed += 1
+              elif old_base in line:
+                  print('::warning::Review old repository URL in package metadata: ' + line.strip())
+          index.write_text(''.join(lines), encoding='utf-8')
+          print(f'Migrated {changed} package icon URL(s)')
+          PY
           test -s Packages
           gzip -n -c Packages > Packages.gz
           bzip2 -c Packages > Packages.bz2
