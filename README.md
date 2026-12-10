@@ -1,4 +1,4 @@
-# Kane's Archive
+# kane's Archive
 
 An archive of legacy iOS packages and tweaks.
 
